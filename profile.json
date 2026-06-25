@@ -1,0 +1,31 @@
+{
+  "nombre": "Ana",
+  "zona_horario_offset": -3,
+  "onboarding_completado": true,
+  "descripcion": "",
+  "horario": {
+    "normal": [],
+    "especial": null
+  },
+  "rastreadores": [],
+  "hitos": [],
+  "config": {},
+  "dinamico": {
+    "rastreo_semanal": {},
+    "rastreo_mensual": {},
+    "gastos_semana": [],
+    "gastos_mes": [],
+    "pendientes": [],
+    "notas": [],
+    "contexto_hoy": [],
+    "contexto_hoy_fecha": "",
+    "conversacion_hoy": [],
+    "conversacion_hoy_fecha": "",
+    "registro_diario": [],
+    "semana_inicio": "",
+    "mes_inicio": "",
+    "estado_animo": null,
+    "hitos_completados": []
+  },
+  "conversation_history": []
+}
